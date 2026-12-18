@@ -1,0 +1,6 @@
+{
+  "name": "IV Compatibility Lab",
+  "description": "Interactive intravenous drug and fluid compatibility simulator, reaction visualizer, and clinical pharmacology quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
